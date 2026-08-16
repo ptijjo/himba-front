@@ -1,30 +1,36 @@
 /**
- * Conditions artiste — textes placeholder (rédaction juridique plus tard).
- * Bump ARTIST_TERMS_VERSION quand le contenu change.
+ * Conditions artiste affichées dans l’app (ArtistTermsGate).
+ * Texte aligné sur docs/conditions-artistes.md — bump la version à chaque changement.
  */
-export const ARTIST_TERMS_VERSION = 'draft-1';
+export const ARTIST_TERMS_VERSION = '1.0';
 
-export const ARTIST_TERMS_TITLE =
-  'Conditions générales & règlement artiste';
+export const ARTIST_TERMS_TITLE = 'Conditions artistes Himba';
 
-export const ARTIST_TERMS_BODY = `Bienvenue sur Himba — conditions pour créer un profil artiste.
+export const ARTIST_TERMS_BODY = `Conditions artistes — Himba (version ${ARTIST_TERMS_VERSION})
 
-Ces textes sont provisoires. Une version définitive (CGU, règlement de publication et conditions de rémunération) sera publiée ultérieurement.
+En créant un profil artiste ou en publiant sur Himba, tu acceptes les CGU, la Politique de confidentialité, les présentes Conditions artistes (licence + déclaration de droits) et les conditions Stripe.
 
-1. Profil artiste
-En créant un profil artiste, tu confirms être habilité à publier les contenus que tu mettras en ligne (titres, pochettes, textes). Tu restes responsable des droits voisins et d’auteur.
+1. Gratuité
+La création du profil artiste est gratuite. Aucun abonnement ni cotisation obligatoire. Himba peut prélever une commission sur les ventes (taux communiqué / configurable, pouvant être 0 % au démarrage).
 
-2. Publication
-Les fichiers audio doivent respecter les formats acceptés par la plateforme. Les titres payants et gratuits sont à ta discrétion, dans les bornes tarifaires Himba. Tout contenu illicite, diffamatoire ou portant atteinte aux droits de tiers pourra être retiré.
+2. Identité & paiements (Stripe)
+Pour monétiser, tu dois compléter la vérification d’identité (KYC) via Stripe Connect dans l’app. Stripe traite tes pièces d’identité et infos de paiement. Himba reçoit surtout le statut de ton compte (en attente, restreint, vérifié). Sans KYC valide, la monétisation peut rester bloquée. Le KYC ne prouve pas que tu détiens les droits sur chaque titre.
 
-3. Rémunération (à venir)
-Le versement des revenus issus des ventes se fera via un prestataire de paiement (ex. Stripe Express) avec vérification d’identité (KYC). Tant que ce parcours n’est pas activé, la création du profil artiste reste gratuite et ne garantit pas encore l’encaissement.
+3. Publication
+Formats audio acceptés : M4A, AAC, MP3. Pochettes : JPEG, PNG, WebP. Prix : gratuit ou payant dans les bornes affichées (ex. 0,50 € à 99,99 €), en euros. Tu es responsable des fichiers, métadonnées et visuels.
 
-4. Modération & compte
-Himba peut restreindre ou suspendre un compte en cas de manquement. Les signalements utilisateurs sont traités selon les règles de la plateforme.
+4. Licence accordée à Himba
+Tu restes propriétaire de tes œuvres. Tu accordes à Himba une licence non exclusive, mondiale, limitée aux services Himba : hébergement, streaming, vente/téléchargement le cas échéant, affichage des pochettes et métadonnées, promotion sur la plateforme, et sous-traitance technique (stockage, CDN, paiements).
 
-5. Acceptation
-En cochant la case après avoir parcouru ce document, tu confirmes avoir pris connaissance de ces règles provisoires et accepter qu’elles évoluent. La version applicable sera indiquée lors des mises à jour.
+5. Déclaration de droits (garantie)
+En publiant, tu déclarés disposer de tous les droits et autorisations nécessaires (auteurs, interprètes, producers, samples, featuring, pochette, etc.) et que l’œuvre ne porte pas atteinte aux droits de tiers. Toute fausse déclaration peut entraîner retrait, suspension des paiements et fermeture de compte.
 
-Version : ${ARTIST_TERMS_VERSION}
+6. Revenus
+Les achats passent par Stripe. Himba calcule commission et part artiste. Les versements suivent Stripe Connect et les règles Himba (y compris suspension en cas de fraude, litige de droits ou KYC incomplet). Tu es responsable de tes obligations fiscales.
+
+7. Modération
+Himba peut retirer un contenu, restreindre ou bannir un compte en cas de manquement, signalement fondé ou obligation légale.
+
+8. Documents complets
+Le texte intégral (CGU, confidentialité, conditions artistes, liens Stripe) est disponible dans la documentation Himba / auprès du support. En cochant la case après lecture, tu confirmes accepter la version ${ARTIST_TERMS_VERSION}.
 `;
