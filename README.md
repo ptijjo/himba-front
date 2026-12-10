@@ -1,13 +1,4 @@
 # Himba — Application mobile (React Native / Expo)
-
-**Documentation de passation technique — 10 décembre 2026**  
-**Dépôt mobile :** https://github.com/ptijjo/himba-front  
-**Branche auditée :** `main` — commit `aa6c6d505003d2148d4c852046a8bbc6577f5cb4`  
-**API associée :** https://github.com/ptijjo/himba-api — branche `main`, commit `1adae076455b93a7a60bfd86cf2f2547d877d120`  
-**Application :** Himba `1.0.25` (`app.json`) ; Android `versionCode: 27`.
-
-> Documentation fondée sur une lecture statique des deux dépôts. Les builds, tests et parcours réels n'ont **pas été exécutés** pendant cet audit. Les états « prêt » ou « en production » doivent être confirmés sur appareils et auprès des responsables des services externes.
-
 ## Objectif fonctionnel
 
 Himba est une application de découverte, streaming et vente de musique. Un auditeur peut parcourir un catalogue, écouter les titres accessibles, suivre des artistes, gérer sa bibliothèque, ses favoris, ses playlists et ses notifications. Un artiste peut demander une vérification d'identité puis gérer ses publications de morceaux et albums via le Studio. Un parcours d'achat Stripe débloque la lecture des titres payants. Une administration/modération distincte utilise des endpoints backend : **le présent dépôt mobile n'est pas le back-office administrateur**.
