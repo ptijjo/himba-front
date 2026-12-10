@@ -2,7 +2,7 @@
 
 ## ALERTE : credentials Android suivis dans Git
 
-Au moment de l'audit, le dépôt **public** contient `credentials.json` avec des champs de mots de passe liés au keystore Android. Son contenu **ne doit pas être reproduit dans la documentation**. Bien que `.gitignore` exclue déjà `/credentials.json`, le fichier apparaît dans l'arbre Git : un fichier précédemment ajouté reste suivi tant qu'il n'est pas explicitement retiré de l'index.
+Au moment de l'audit, le dépôt **public** ne contient aucun`credentials.json` avec des champs de mots de passe liés au keystore Android.
 
 **Procédure de traitement (à coordonner avec le propriétaire des stores et les autres contributeurs) :**
 
